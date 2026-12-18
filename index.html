@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jimfresh Jewelries - Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="nav-box">
+      <a class="brand" href="index.html">Jimfresh Jewelries</a>
+      <button id="menu-btn" class="menu-btn" type="button" aria-expanded="false">Menu</button>
+      <nav id="nav-menu" class="nav-menu">
+        <a href="index.html" class="active">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Checkout &amp; Contact</a>
+        <button id="theme-btn" class="small-btn" type="button">Dark Mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <h1>Jimfresh Jewelries</h1>
+        <p>Rings, anklets, hand bangles, and colorful metallic pieces. Worldwide delivery from KNUST, Ghana.</p>
+        <a href="#catalog" class="btn">Browse Jewelry</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=70" alt="Assorted gold and silver jewelry pieces" />
+    </section>
+
+    <section id="catalog" class="catalog">
+      <div class="catalog-head">
+        <h2>Jewelry Catalog</h2>
+        <div class="filter-row">
+          <button class="filter-btn active" data-type="all" type="button">All</button>
+          <button class="filter-btn" data-type="rings" type="button">Rings</button>
+          <button class="filter-btn" data-type="anklets" type="button">Anklets</button>
+          <button class="filter-btn" data-type="bangles" type="button">Hand Bangles</button>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="card" data-type="rings">
+          <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=600&q=70" alt="Gold band ring on light surface" />
+          <h3>Classic Gold Signet Ring</h3>
+          <p class="color">Color: Gold</p>
+          <p class="price">$18</p>
+          <button class="btn add-btn" data-name="Classic Gold Signet Ring" data-price="18" type="button">Add to Cart</button>
+        </article>
+
+        <article class="card" data-type="anklets">
+          <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=600&q=70" alt="Metallic silver anklet chain" />
+          <h3>Silver Wave Anklet</h3>
+          <p class="color">Color: Silver</p>
+          <p class="price">$15</p>
+          <button class="btn add-btn" data-name="Silver Wave Anklet" data-price="15" type="button">Add to Cart</button>
+        </article>
+
+        <article class="card" data-type="bangles">
+          <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=600&q=70" alt="Stack of colorful metallic hand bangles" />
+          <h3>Rainbow Metallic Bangle Set</h3>
+          <p class="color">Color: Multi-color</p>
+          <p class="price">$24</p>
+          <button class="btn add-btn" data-name="Rainbow Metallic Bangle Set" data-price="24" type="button">Add to Cart</button>
+        </article>
+
+        <article class="card" data-type="rings">
+          <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=600&q=70" alt="Rose-toned metallic ring and jewelry" />
+          <h3>Rose Alloy Stack Rings</h3>
+          <p class="color">Color: Rose Gold</p>
+          <p class="price">$20</p>
+          <button class="btn add-btn" data-name="Rose Alloy Stack Rings" data-price="20" type="button">Add to Cart</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="cart-box">
+      <h2>Your Cart (<span id="cart-count">0</span>)</h2>
+      <ul id="cart-items" class="cart-list"></ul>
+      <p class="total-line">Total: $<span id="cart-total">0</span></p>
+      <div class="cart-actions">
+        <a href="contact.html" class="btn">Proceed to Order</a>
+        <button id="clear-cart-btn" class="small-btn" type="button">Clear Cart</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Jimfresh Jewelries · Built by Stacy (KNUST) · WhatsApp/Call: 0591084314</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

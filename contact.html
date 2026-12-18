@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jimfresh Jewelries - Checkout &amp; Contact</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="nav-box">
+      <a class="brand" href="index.html">Jimfresh Jewelries</a>
+      <button id="menu-btn" class="menu-btn" type="button" aria-expanded="false">Menu</button>
+      <nav id="nav-menu" class="nav-menu">
+        <a href="index.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Checkout &amp; Contact</a>
+        <button id="theme-btn" class="small-btn" type="button">Dark Mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="cart-box">
+      <h2>Cart Summary (<span id="cart-count">0</span>)</h2>
+      <ul id="cart-items" class="cart-list"></ul>
+      <p class="total-line">Total: $<span id="cart-total">0</span></p>
+      <button id="clear-cart-btn" class="small-btn" type="button">Clear Cart</button>
+    </section>
+
+    <section class="form-box">
+      <h1>Order &amp; Worldwide Delivery Form</h1>
+      <p>Direct WhatsApp / Call Stacy: <strong>0591084314</strong></p>
+
+      <form id="order-form" novalidate>
+        <label for="customer-name">Full Name</label>
+        <input id="customer-name" type="text" placeholder="Your name" />
+        <small id="err-name" class="err"></small>
+
+        <label for="customer-email">Email Address</label>
+        <input id="customer-email" type="email" placeholder="you@example.com" />
+        <small id="err-email" class="err"></small>
+
+        <label for="customer-country">Country / Location</label>
+        <input id="customer-country" type="text" placeholder="e.g. Ghana (KNUST), UK, USA, Nigeria" />
+        <small id="err-country" class="err"></small>
+
+        <label for="customer-note">Jewelry Color / Delivery Note</label>
+        <textarea id="customer-note" rows="4" placeholder="Preferred metal color, size, or delivery note"></textarea>
+        <small id="err-note" class="err"></small>
+
+        <button class="btn" type="submit">Place Order Request</button>
+        <p id="order-msg" class="msg"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Jimfresh Jewelries · Built by Stacy (KNUST) · WhatsApp/Call: 0591084314</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
